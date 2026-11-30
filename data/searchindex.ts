@@ -4,7 +4,6 @@ export type SearchEntry = {
   headings: string[]; // isi <h2> di halaman tersebut
 };
 
-// Tambahkan entri baru setiap kali membuat halaman atau <h2> baru
 export const searchIndex: SearchEntry[] = [
   {
     title: "Dashboard",

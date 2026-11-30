@@ -1,22 +1,42 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Button from "@/components/button";
 import TransactionCard from "@/components/transactioncard";
+import Breadcrumb from "@/components/breadcrumbs";
+import SummarySkeleton from "@/components/summaryskeleton";
+import summaryData from "@/data/summary.json";
 
-const summary = [
-  { id: 1, label: "Saldo Usaha", value: "Rp 2.750.000" },
-  { id: 2, label: "Pendapatan Layanan", value: "Rp 3.200.000" },
-  { id: 3, label: "Pengeluaran", value: "Rp 750.000" },
-  { id: 4, label: "Estimasi Laba Kotor", value: "Rp 2.100.000" },
-];
+type SummaryItem = {
+  id: number;
+  label: string;
+  value: string;
+};
 
 export default function DashboardPage() {
   const [isOpen, setIsOpen] = useState(false);
+  const [isLoading, setIsLoading] = useState(true);
+  const [summary, setSummary] = useState<SummaryItem[]>([]);
+
+  // Simulasi pengambilan data asynchronous dengan jeda 600 ms
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setSummary(summaryData);
+      setIsLoading(false);
+    }, 3000);
+
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
     <>
+      
       <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10">
+        <Breadcrumb
+          items={[
+           { label: "Dashboard"},
+          ]}
+        />
         <h1 className="text-3xl font-bold text-neutral-900 sm:text-5xl">
           Puspita Finance
         </h1>

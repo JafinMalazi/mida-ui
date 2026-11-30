@@ -10,7 +10,7 @@ type SidebarProps = {
 const mainMenu = [
   { label: "Dashboard", href: "/dashboard" },
   { label: "Transaksi", href: "/transaksi" },
-  { label: "Peralatan", href: "/peralatan" },
+  { label: "Perlengkapan", href: "/perlengkapan" },
   { label: "Biaya dan Laba", href: "/biaya-laba" },
   { label: "Rekonsiliasi", href: "/rekonsiliasi" },
   { label: "Standar Pemakaian", href: "/std-pemakaian" },

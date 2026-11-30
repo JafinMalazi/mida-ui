@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "jenis": "Rias Wisuda",
+    "harga": 200000,
+    "bahan": [
+      { "perlengkapanId": 1, "bagi": 30 },
+      { "perlengkapanId": 2, "bagi": 40 },
+      { "perlengkapanId": 3, "bagi": 60 },
+      { "perlengkapanId": 4, "bagi": 50 },
+      { "perlengkapanId": 5, "bagi": 40 },
+      { "perlengkapanId": 6, "bagi": 50 },
+      { "perlengkapanId": 7, "bagi": 30 },
+      { "perlengkapanId": 8, "bagi": 20 }
+    ]
+  },
+  {
+    "id": 2,
+    "jenis": "Rias Karnaval (per orang)",
+    "harga": 80000,
+    "bahan": [
+      { "perlengkapanId": 1, "bagi": 40 },
+      { "perlengkapanId": 2, "bagi": 50 },
+      { "perlengkapanId": 3, "bagi": 80 },
+      { "perlengkapanId": 4, "bagi": 80 },
+      { "perlengkapanId": 5, "bagi": 60 },
+      { "perlengkapanId": 8, "bagi": 30 }
+    ]
+  },
+  {
+    "id": 3,
+    "jenis": "Rias Tetangga",
+    "harga": 100000,
+    "bahan": [
+      { "perlengkapanId": 1, "bagi": 60 },
+      { "perlengkapanId": 2, "bagi": 60 },
+      { "perlengkapanId": 3, "bagi": 80 },
+      { "perlengkapanId": 6, "bagi": 70 },
+      { "perlengkapanId": 8, "bagi": 40 }
+    ]
+  }
+]

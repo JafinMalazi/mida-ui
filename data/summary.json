@@ -1,0 +1,6 @@
+[
+  { "id": 1, "label": "Saldo Usaha", "value": "Rp 2.750.000" },
+  { "id": 2, "label": "Pendapatan Layanan", "value": "Rp 3.200.000" },
+  { "id": 3, "label": "Pengeluaran", "value": "Rp 750.000" },
+  { "id": 4, "label": "Estimasi Laba Kotor", "value": "Rp 2.100.000" }
+]

@@ -18,7 +18,6 @@ export default function DashboardPage() {
   const [isLoading, setIsLoading] = useState(true);
   const [summary, setSummary] = useState<SummaryItem[]>([]);
 
-  // Simulasi pengambilan data asynchronous dengan jeda 600 ms
   useEffect(() => {
     const timer = setTimeout(() => {
       setSummary(summaryData);
@@ -55,20 +54,25 @@ export default function DashboardPage() {
 
         <section
           aria-label="Ringkasan keuangan"
+          aria-busy={isLoading}
           className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4"
         >
-          {summary.map((item) => (
-            <div
-              key={item.id}
-              className="rounded-lg border border-neutral-300 bg-white p-4"
-            >
-              <p className="text-sm text-neutral-700">{item.label}</p>
+          {isLoading
+            ? Array.from({ length: 4 }).map((_, index) => (
+              <SummarySkeleton key={index} />
+             ))
+            : summary.map((item) => (
+              <div
+                key={item.id}
+                className="rounded-lg border border-neutral-300 bg-white p-4"
+              >
+                <p className="text-sm text-neutral-700">{item.label}</p>
 
-              <p className="mt-1 text-lg font-semibold text-neutral-900">
-                {item.value}
-              </p>
-            </div>
-          ))}
+                <p className="mt-1 text-lg font-semibold text-neutral-900">
+                  {item.value}
+                </p>
+              </div>
+            ))}
         </section>
 
         <div className="mt-8">
